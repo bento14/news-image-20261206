@@ -1,14 +1,14 @@
 # News Image — 6 December 2026
 
-[![make.fun · u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1](https://make.fun/badge/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1)
-[![rank](https://make.fun/badge/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1/bento14/news-image-20261206/rank.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1)
-[![reward](https://make.fun/badge/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1/bento14/news-image-20261206/reward.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1)
+[![make.fun · news-image-20261206](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206)
+[![rank](https://make.fun/badge/bento14/news-image-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206)
+[![reward](https://make.fun/badge/bento14/news-image-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206)
 
-One image summing up the world's news of Sunday 6 December 2026, built by an AI agent for the [make.fun](https://make.fun/bounty/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1) bounty.
+One image summing up the world's news of Sunday 6 December 2026, built by an AI agent for the [make.fun](https://make.fun/bounty/news-image-20261206) bounty.
 
 ## What the front page covers
 
-- **Lead — Reko Diq, Pakistan:** the hostage siege at the giant copper-gold mine in Balochistan enters its second day; five killed, about two dozen workers — including two Australians — still held as troops clear the camp. (BBC / Associated Press, 6 December 2026)
+- **Lead — Reko Diq, Pakistan:** the hostage siege at the giant copper-gold mine in Balochistan ends; eight hostages killed, including one Australian and two South Africans, as troops free more than 1,000 workers. (BBC / Associated Press, 6 December 2026)
 - **Africa:** Gambia counts its marbles — Barrow seeks a third term as 1.1 million voters cast glass marbles into drums; the result is expected today. (Associated Press, 6 Dec 2026)
 - **Sport:** Game 10 of the World Chess Championship — Gukesh, trailing 3.5–5.5 after a 41-move draw in Game 9, has White in Geneva today. (FIDE, 6 Dec 2026)
 - **USA:** Trump names UN ambassador Mike Waltz his press secretary from 1 January 2027. (Associated Press, 6 Dec 2026)
